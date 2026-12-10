@@ -21,6 +21,11 @@
     font-family: var(--font-sans);
     background-color: #0a0a0b;
     color: #f5f3ee;
+    min-width: 1280px;
+  }
+
+  body {
+    min-width: 1280px;
   }
 
   ::-webkit-scrollbar {
