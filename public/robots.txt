@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-tranhongminh.web.app/sitemap.xml
+
