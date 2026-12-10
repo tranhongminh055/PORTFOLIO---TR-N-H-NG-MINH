@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" width="640" height="720">
+  <defs>
+    <linearGradient id="feBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c0801"/>
+      <stop offset="55%" stop-color="#171412"/>
+      <stop offset="100%" stop-color="#101828"/>
+    </linearGradient>
+    <linearGradient id="feBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="720" fill="url(#feBg)"/>
+
+  <!-- Subtle architectural dot grid -->
+  <g fill="#ffffff" opacity="0.08">
+    <circle cx="48" cy="48" r="2"/><circle cx="96" cy="48" r="2"/><circle cx="144" cy="48" r="2"/><circle cx="192" cy="48" r="2"/><circle cx="240" cy="48" r="2"/><circle cx="288" cy="48" r="2"/><circle cx="336" cy="48" r="2"/><circle cx="384" cy="48" r="2"/><circle cx="432" cy="48" r="2"/><circle cx="480" cy="48" r="2"/><circle cx="528" cy="48" r="2"/><circle cx="576" cy="48" r="2"/>
+    <circle cx="48" cy="96" r="2"/><circle cx="96" cy="96" r="2"/><circle cx="144" cy="96" r="2"/><circle cx="192" cy="96" r="2"/><circle cx="240" cy="96" r="2"/><circle cx="288" cy="96" r="2"/><circle cx="336" cy="96" r="2"/><circle cx="384" cy="96" r="2"/><circle cx="432" cy="96" r="2"/><circle cx="480" cy="96" r="2"/><circle cx="528" cy="96" r="2"/><circle cx="576" cy="96" r="2"/>
+  </g>
+
+  <!-- Soft Blue Ambient Glow -->
+  <circle cx="480" cy="180" r="190" fill="#2563eb" opacity="0.16"/>
+  <circle cx="140" cy="580" r="160" fill="#38bdf8" opacity="0.10"/>
+
+  <!-- Main Code / Component Window -->
+  <rect x="44" y="64" width="552" height="312" rx="18" fill="#141417" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <rect x="44" y="64" width="552" height="44" rx="18" fill="#1c1c21"/>
+  <rect x="44" y="92" width="552" height="16" fill="#1c1c21"/>
+  <circle cx="72" cy="86" r="6" fill="#ef4444"/>
+  <circle cx="94" cy="86" r="6" fill="#f59e0b"/>
+  <circle cx="116" cy="86" r="6" fill="#22c55e"/>
+  <text x="150" y="91" font-family="monospace" font-size="13" fill="#9ca3af">App.tsx — React + TypeScript</text>
+
+  <!-- Code Lines -->
+  <text x="72" y="148" font-family="monospace" font-size="15" fill="#60a5fa">import</text>
+  <text x="136" y="148" font-family="monospace" font-size="15" fill="#f8fafc">{ useState }</text>
+  <text x="252" y="148" font-family="monospace" font-size="15" fill="#60a5fa">from</text>
+  <text x="298" y="148" font-family="monospace" font-size="15" fill="#34d399">'react'</text>
+
+  <text x="72" y="184" font-family="monospace" font-size="15" fill="#c084fc">export function</text>
+  <text x="218" y="184" font-family="monospace" font-size="15" fill="#fbbf24">ResponsiveUI</text>
+  <text x="330" y="184" font-family="monospace" font-size="15" fill="#f8fafc">() {</text>
+
+  <text x="96" y="218" font-family="monospace" font-size="15" fill="#60a5fa">const</text>
+  <text x="150" y="218" font-family="monospace" font-size="15" fill="#f8fafc">stack = [</text>
+  <text x="234" y="218" font-family="monospace" font-size="15" fill="#34d399">'React'</text>
+  <text x="298" y="218" font-family="monospace" font-size="15" fill="#f8fafc">,</text>
+  <text x="314" y="218" font-family="monospace" font-size="15" fill="#34d399">'Next.js'</text>
+  <text x="398" y="218" font-family="monospace" font-size="15" fill="#f8fafc">,</text>
+  <text x="414" y="218" font-family="monospace" font-size="15" fill="#34d399">'TS'</text>
+  <text x="454" y="218" font-family="monospace" font-size="15" fill="#f8fafc">];</text>
+
+  <text x="96" y="252" font-family="monospace" font-size="15" fill="#c084fc">return</text>
+  <text x="160" y="252" font-family="monospace" font-size="15" fill="#f8fafc">(</text>
+  <text x="120" y="286" font-family="monospace" font-size="15" fill="#38bdf8">&lt;Layout</text>
+  <text x="194" y="286" font-family="monospace" font-size="15" fill="#fbbf24">theme</text>
+  <text x="242" y="286" font-family="monospace" font-size="15" fill="#f8fafc">=</text>
+  <text x="254" y="286" font-family="monospace" font-size="15" fill="#34d399">"pixel-perfect"</text>
+  <text x="402" y="286" font-family="monospace" font-size="15" fill="#38bdf8">/&gt;</text>
+  <text x="96" y="320" font-family="monospace" font-size="15" fill="#f8fafc">);</text>
+  <text x="72" y="352" font-family="monospace" font-size="15" fill="#f8fafc">}</text>
+
+  <!-- Live Responsive UI Preview Card (Bottom) -->
+  <rect x="44" y="408" width="340" height="252" rx="18" fill="#ffffff"/>
+  <rect x="64" y="430" width="96" height="24" rx="12" fill="#dbeafe"/>
+  <text x="80" y="447" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#2563eb">UI SYSTEM</text>
+  <text x="64" y="492" font-family="Poppins, Inter, sans-serif" font-size="24" font-weight="700" fill="#0c0801">Fast &amp; Responsive</text>
+  <text x="64" y="518" font-family="Inter, sans-serif" font-size="13" fill="#52525b">ReactJS • NextJS • TypeScript • Tailwind</text>
+
+  <!-- Mini Metric Bars -->
+  <rect x="64" y="544" width="300" height="42" rx="10" fill="#f4f4f5"/>
+  <text x="80" y="570" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0c0801">Performance Score</text>
+  <text x="316" y="570" font-family="monospace" font-size="14" font-weight="700" fill="#16a34a">99/100</text>
+
+  <rect x="64" y="600" width="142" height="38" rx="10" fill="#2563eb"/>
+  <text x="92" y="624" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Live Preview</text>
+  <rect x="218" y="600" width="146" height="38" rx="10" fill="#0c0801"/>
+  <text x="246" y="624" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Flutter Web</text>
+
+  <!-- Mobile Breakpoint Preview Card (Bottom Right) -->
+  <rect x="408" y="408" width="188" height="252" rx="24" fill="#1c1c21" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2"/>
+  <rect x="478" y="422" width="48" height="6" rx="3" fill="#3f3f46"/>
+  <rect x="424" y="446" width="156" height="84" rx="12" fill="url(#feBlue)"/>
+  <text x="440" y="484" font-family="Poppins, Inter, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Mobile</text>
+  <text x="440" y="506" font-family="Inter, sans-serif" font-size="12" fill="#e0f2fe">375px Ready</text>
+  <rect x="424" y="546" width="156" height="38" rx="10" fill="#27272a"/>
+  <text x="444" y="570" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#e4e4e7">✓ Bilingual EN/VI</text>
+  <rect x="424" y="596" width="156" height="38" rx="10" fill="#27272a"/>
+  <text x="444" y="620" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#34d399">✓ Firebase Ready</text>
+</svg>
+

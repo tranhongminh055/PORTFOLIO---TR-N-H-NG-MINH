@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="darkbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#131b2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#darkbg)"/>
+
+  <!-- Header -->
+  <rect width="1280" height="68" fill="#0f172a"/>
+  <line x1="0" y1="68" x2="1280" y2="68" stroke="#1e293b" stroke-width="2"/>
+  <rect x="48" y="18" width="32" height="32" rx="8" fill="url(#accent)"/>
+  <text x="94" y="41" font-family="Poppins, Inter, sans-serif" font-size="20" font-weight="700" fill="#ffffff">SmartRec AI</text>
+  <text x="242" y="40" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#60a5fa">Speech-to-Text Engine v2.0</text>
+  <rect x="1056" y="18" width="176" height="32" rx="16" fill="#1e293b"/>
+  <circle cx="1076" cy="34" r="5" fill="#34d399"/>
+  <text x="1090" y="39" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">AI Pipeline Active</text>
+
+  <!-- Left Panel: Upload + Audio Waveform -->
+  <rect x="48" y="96" width="560" height="576" rx="18" fill="#111827" stroke="#1f2937" stroke-width="2"/>
+  <text x="80" y="138" font-family="Poppins, Inter, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Media Upload &amp; Processing</text>
+  <text x="80" y="164" font-family="Inter, sans-serif" font-size="14" fill="#94a3b8">Large file streaming • MP3, WAV, MP4, MKV (up to 2GB)</text>
+
+  <!-- Active File Card -->
+  <rect x="80" y="190" width="496" height="120" rx="14" fill="#1e293b"/>
+  <text x="104" y="224" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#ffffff">research_lecture_session_04.mp4</text>
+  <text x="104" y="248" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">428.6 MB • 48:15 duration • 98.7% confidence</text>
+  <rect x="104" y="270" width="448" height="12" rx="6" fill="#0f172a"/>
+  <rect x="104" y="270" width="396" height="12" rx="6" fill="url(#accent)"/>
+  <text x="498" y="248" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#60a5fa">88%</text>
+
+  <!-- Waveform Visualizer -->
+  <rect x="80" y="334" width="496" height="196" rx="14" fill="#0b1120" stroke="#1e293b"/>
+  <text x="104" y="366" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#60a5fa">NEURAL ACOUSTIC SPECTRUM</text>
+  <g fill="#3b82f6">
+    <rect x="108" y="420" width="8" height="36" rx="4"/>
+    <rect x="126" y="402" width="8" height="72" rx="4"/>
+    <rect x="144" y="388" width="8" height="100" rx="4"/>
+    <rect x="162" y="410" width="8" height="56" rx="4"/>
+    <rect x="180" y="378" width="8" height="120" rx="4"/>
+    <rect x="198" y="396" width="8" height="84" rx="4"/>
+    <rect x="216" y="416" width="8" height="44" rx="4"/>
+    <rect x="234" y="384" width="8" height="108" rx="4" fill="#6366f1"/>
+    <rect x="252" y="370" width="8" height="136" rx="4" fill="#6366f1"/>
+    <rect x="270" y="392" width="8" height="92" rx="4" fill="#6366f1"/>
+    <rect x="288" y="408" width="8" height="60" rx="4" fill="#8b5cf6"/>
+    <rect x="306" y="376" width="8" height="124" rx="4" fill="#8b5cf6"/>
+    <rect x="324" y="398" width="8" height="80" rx="4" fill="#8b5cf6"/>
+    <rect x="342" y="418" width="8" height="40" rx="4" fill="#8b5cf6"/>
+    <rect x="360" y="386" width="8" height="104" rx="4" fill="#3b82f6"/>
+    <rect x="378" y="404" width="8" height="68" rx="4"/>
+    <rect x="396" y="390" width="8" height="96" rx="4"/>
+    <rect x="414" y="412" width="8" height="52" rx="4"/>
+    <rect x="432" y="380" width="8" height="116" rx="4"/>
+    <rect x="450" y="406" width="8" height="64" rx="4"/>
+    <rect x="468" y="422" width="8" height="32" rx="4" opacity="0.45"/>
+    <rect x="486" y="414" width="8" height="48" rx="4" opacity="0.45"/>
+    <rect x="504" y="400" width="8" height="76" rx="4" opacity="0.45"/>
+    <rect x="522" y="424" width="8" height="28" rx="4" opacity="0.45"/>
+  </g>
+
+  <rect x="80" y="556" width="236" height="44" rx="10" fill="#2563eb"/>
+  <text x="142" y="583" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Export SRT / TXT</text>
+  <rect x="332" y="556" width="244" height="44" rx="10" fill="#1e293b"/>
+  <text x="398" y="583" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">Copy Transcript</text>
+
+  <!-- Right Panel: Live Transcript -->
+  <rect x="636" y="96" width="596" height="576" rx="18" fill="#111827" stroke="#1f2937" stroke-width="2"/>
+  <text x="668" y="138" font-family="Poppins, Inter, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Real-Time AI Transcription</text>
+  <text x="668" y="164" font-family="Inter, sans-serif" font-size="14" fill="#34d399">● Auto-punctuation &amp; speaker timestamps enabled</text>
+
+  <!-- Transcript Blocks -->
+  <rect x="668" y="190" width="532" height="116" rx="12" fill="#1e293b"/>
+  <text x="690" y="218" font-family="monospace" font-size="13" font-weight="700" fill="#60a5fa">[00:01:12 — Speaker 1]</text>
+  <text x="690" y="246" font-family="Inter, sans-serif" font-size="15" fill="#f1f5f9">Welcome everyone. Today we benchmark our Speech-to-Text</text>
+  <text x="690" y="270" font-family="Inter, sans-serif" font-size="15" fill="#f1f5f9">pipeline on large multi-hour lecture recordings.</text>
+
+  <rect x="668" y="324" width="532" height="116" rx="12" fill="#1e293b"/>
+  <text x="690" y="352" font-family="monospace" font-size="13" font-weight="700" fill="#a78bfa">[00:04:38 — Speaker 2]</text>
+  <text x="690" y="380" font-family="Inter, sans-serif" font-size="15" fill="#f1f5f9">Chunked streaming reduced transcription latency by 62%</text>
+  <text x="690" y="404" font-family="Inter, sans-serif" font-size="15" fill="#f1f5f9">while keeping word error rate under 2.1% across accents.</text>
+
+  <rect x="668" y="458" width="532" height="142" rx="12" fill="#172554" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="690" y="486" font-family="monospace" font-size="13" font-weight="700" fill="#93c5fd">[00:08:19 — Transcribing Live...]</text>
+  <text x="690" y="514" font-family="Inter, sans-serif" font-size="15" fill="#ffffff">Progress visualization updates every chunk so users can</text>
+  <text x="690" y="538" font-family="Inter, sans-serif" font-size="15" fill="#ffffff">read completed segments immediately while upload continues.</text>
+</svg>
+

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#f1f5f9"/>
+  <!-- Navy Deep Blue Header (SPORT ZONE DSS) -->
+  <rect width="1280" height="84" fill="#0f172a"/>
+  <rect x="32" y="22" width="164" height="40" rx="10" fill="#1d4ed8"/>
+  <text x="50" y="47" font-family="Poppins, Inter, sans-serif" font-size="15" font-weight="700" fill="#ffffff">SPORT ZONE DSS</text>
+  <text x="218" y="40" font-family="Poppins, Inter, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Decision Retail Studio 2026</text>
+  <text x="218" y="62" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">AHP Saaty Decision Support System • C# .NET 10 WinForms + Python + SQL Server</text>
+  <rect x="1084" y="24" width="164" height="36" rx="8" fill="#dc2626"/>
+  <text x="1126" y="47" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#ffffff">DecisionMaker</text>
+
+  <!-- 4 Tabs Bar -->
+  <rect x="0" y="84" width="1280" height="52" fill="#ffffff"/>
+  <line x1="0" y1="136" x2="1280" y2="136" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="32" y="92" width="176" height="36" rx="8" fill="#2563eb"/>
+  <text x="56" y="115" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#ffffff">1. AHP Ranking</text>
+  <text x="236" y="115" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#475569">2. Saaty Matrix</text>
+  <text x="386" y="115" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#475569">3. OLAP Rollup</text>
+  <text x="536" y="115" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#475569">4. AI Assistant</text>
+  <rect x="976" y="94" width="272" height="32" rx="16" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="1002" y="115" font-family="monospace" font-size="13" font-weight="700" fill="#047857">Consistency Ratio CR = 0.0152 ✓</text>
+
+  <!-- Left Card: Strategic Product Ranking -->
+  <rect x="32" y="164" width="664" height="520" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="60" y="206" font-family="Poppins, Inter, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Q4/2026 Strategic Budget Allocation Ranking</text>
+  <text x="60" y="230" font-family="Inter, sans-serif" font-size="13" fill="#64748b">Live SQL Server (DSS_SalesDB • 12 Normalized 3NF Tables) → Python AHP Engine</text>
+
+  <!-- Bar 1 -->
+  <text x="60" y="284" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0f172a">#1 Running Footwear Pro</text>
+  <text x="596" y="284" font-family="monospace" font-size="15" font-weight="700" fill="#2563eb">0.384</text>
+  <rect x="60" y="298" width="596" height="24" rx="12" fill="#e2e8f0"/>
+  <rect x="60" y="298" width="520" height="24" rx="12" fill="#2563eb"/>
+
+  <!-- Bar 2 -->
+  <text x="60" y="366" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0f172a">#2 Smart Fitness Wearables</text>
+  <text x="596" y="366" font-family="monospace" font-size="15" font-weight="700" fill="#0284c7">0.291</text>
+  <rect x="60" y="380" width="596" height="24" rx="12" fill="#e2e8f0"/>
+  <rect x="60" y="380" width="404" height="24" rx="12" fill="#0ea5e9"/>
+
+  <!-- Bar 3 -->
+  <text x="60" y="448" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0f172a">#3 Performance Apparel</text>
+  <text x="596" y="448" font-family="monospace" font-size="15" font-weight="700" fill="#6366f1">0.198</text>
+  <rect x="60" y="462" width="596" height="24" rx="12" fill="#e2e8f0"/>
+  <rect x="60" y="462" width="286" height="24" rx="12" fill="#6366f1"/>
+
+  <!-- Bar 4 -->
+  <text x="60" y="530" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0f172a">#4 Training Accessories</text>
+  <text x="596" y="530" font-family="monospace" font-size="15" font-weight="700" fill="#64748b">0.127</text>
+  <rect x="60" y="544" width="596" height="24" rx="12" fill="#e2e8f0"/>
+  <rect x="60" y="544" width="188" height="24" rx="12" fill="#94a3b8"/>
+
+  <rect x="60" y="608" width="248" height="44" rx="10" fill="#0f172a"/>
+  <text x="94" y="635" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Run Python DSS Engine</text>
+
+  <!-- Right Card: Saaty Pairwise Matrix & SQL Status -->
+  <rect x="724" y="164" width="524" height="520" rx="16" fill="#0f172a"/>
+  <text x="756" y="208" font-family="Poppins, Inter, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Saaty AHP Pairwise Matrix</text>
+  <text x="756" y="232" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">Profit Margin • Growth Rate • Turnover • Risk</text>
+
+  <!-- Matrix Table -->
+  <rect x="756" y="260" width="460" height="220" rx="12" fill="#1e293b"/>
+  <text x="780" y="298" font-family="monospace" font-size="14" fill="#93c5fd">Criteria     Profit   Growth   Turn   Weight</text>
+  <line x1="774" y1="314" x2="1198" y2="314" stroke="#334155"/>
+  <text x="780" y="348" font-family="monospace" font-size="14" fill="#ffffff">Profit        1.00     2.00    3.00    0.539</text>
+  <text x="780" y="392" font-family="monospace" font-size="14" fill="#ffffff">Growth        0.50     1.00    2.00    0.297</text>
+  <text x="780" y="436" font-family="monospace" font-size="14" fill="#ffffff">Turnover      0.33     0.50    1.00    0.164</text>
+
+  <rect x="756" y="508" width="460" height="144" rx="12" fill="#172554" stroke="#2563eb"/>
+  <text x="780" y="544" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#93c5fd">OLAP &amp; What-If Simulation Ready</text>
+  <text x="780" y="574" font-family="Inter, sans-serif" font-size="13" fill="#e2e8f0">• Dynamic DB-to-DSS pipeline (DENSE_RANK &amp; JOIN 7 tables)</text>
+  <text x="780" y="600" font-family="Inter, sans-serif" font-size="13" fill="#e2e8f0">• Role-based access: DecisionMaker, Admin, SalesManager</text>
+  <text x="780" y="626" font-family="Inter, sans-serif" font-size="13" fill="#34d399">• Verified end-to-end with test_dss_pipeline.py</text>
+</svg>
+

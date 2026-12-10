@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090d12"/>
+      <stop offset="55%" stop-color="#1b262c"/>
+      <stop offset="100%" stop-color="#0b0f10"/>
+    </linearGradient>
+    <radialGradient id="fog" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090d12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <rect width="1280" height="720" fill="url(#fog)"/>
+
+  <!-- Atmospheric Forest Silhouettes -->
+  <polygon points="0,720 120,340 240,720" fill="#06090c"/>
+  <polygon points="150,720 260,390 370,720" fill="#080c10"/>
+  <polygon points="940,720 1060,320 1180,720" fill="#06090c"/>
+  <polygon points="1080,720 1190,370 1280,720" fill="#080c10"/>
+  <rect x="0" y="540" width="1280" height="180" fill="#050709"/>
+
+  <!-- Top Game HUD Badges -->
+  <rect x="44" y="36" width="180" height="36" rx="8" fill="#111827" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="66" y="59" font-family="monospace" font-size="13" font-weight="700" fill="#f87171">UNITY 3D • C# FPS</text>
+  <rect x="1032" y="36" width="204" height="36" rx="8" fill="#111827" stroke="#334155"/>
+  <text x="1056" y="59" font-family="monospace" font-size="13" font-weight="700" fill="#e2e8f0">DAY 01 • NIGHTFALL</text>
+
+  <!-- Center Title -->
+  <text x="640" y="250" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#f87171" letter-spacing="5">FIRST-PERSON SURVIVAL HORROR</text>
+  <text x="640" y="330" text-anchor="middle" font-family="Poppins, Inter, sans-serif" font-size="68" font-weight="800" fill="#ffffff" letter-spacing="2">DEAD ISLAND</text>
+  <text x="640" y="394" text-anchor="middle" font-family="Poppins, Inter, sans-serif" font-size="44" font-weight="700" fill="#dc2626" letter-spacing="8">SURVIVAL</text>
+  <text x="640" y="444" text-anchor="middle" font-family="Inter, sans-serif" font-size="17" fill="#cbd5e1">C400 Plane Crash Intro • Dynamic Zombie AI Spawner • Resource Crafting</text>
+
+  <!-- Crosshair -->
+  <circle cx="640" cy="496" r="14" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="640" cy="496" r="2.5" fill="#ef4444"/>
+
+  <!-- Bottom Left: 5 Survival Stats HUD -->
+  <rect x="44" y="544" width="440" height="136" rx="14" fill="#0b0f17" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="68" y="576" font-family="monospace" font-size="12" font-weight="700" fill="#94a3b8">SURVIVAL VITALS HUD</text>
+
+  <text x="68" y="606" font-family="monospace" font-size="12" fill="#f87171">HP</text>
+  <rect x="108" y="595" width="144" height="12" rx="6" fill="#1f2937"/>
+  <rect x="108" y="595" width="118" height="12" rx="6" fill="#ef4444"/>
+
+  <text x="68" y="632" font-family="monospace" font-size="12" fill="#fbbf24">STM</text>
+  <rect x="108" y="621" width="144" height="12" rx="6" fill="#1f2937"/>
+  <rect x="108" y="621" width="102" height="12" rx="6" fill="#f59e0b"/>
+
+  <text x="68" y="658" font-family="monospace" font-size="12" fill="#38bdf8">H2O</text>
+  <rect x="108" y="647" width="144" height="12" rx="6" fill="#1f2937"/>
+  <rect x="108" y="647" width="128" height="12" rx="6" fill="#0ea5e9"/>
+
+  <text x="276" y="606" font-family="monospace" font-size="12" fill="#4ade80">FOOD</text>
+  <rect x="322" y="595" width="136" height="12" rx="6" fill="#1f2937"/>
+  <rect x="322" y="595" width="94" height="12" rx="6" fill="#22c55e"/>
+
+  <text x="276" y="632" font-family="monospace" font-size="12" fill="#c084fc">SAN</text>
+  <rect x="322" y="621" width="136" height="12" rx="6" fill="#1f2937"/>
+  <rect x="322" y="621" width="108" height="12" rx="6" fill="#a855f7"/>
+
+  <!-- Bottom Right: Weapon / Objective -->
+  <rect x="856" y="544" width="380" height="136" rx="14" fill="#0b0f17" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880" y="576" font-family="monospace" font-size="12" font-weight="700" fill="#f87171">OBJECTIVE: SURVIVE THE CRASH SITE</text>
+  <text x="880" y="608" font-family="Inter, sans-serif" font-size="14" fill="#e2e8f0">• Scavenge wood, stone &amp; medical supplies</text>
+  <text x="880" y="634" font-family="Inter, sans-serif" font-size="14" fill="#e2e8f0">• Evade sound-reactive Zombie / Mutant AI</text>
+  <text x="880" y="660" font-family="monospace" font-size="12" fill="#64748b">HLSL Shaders • Dynamic Day-Night Cycle</text>
+</svg>
+

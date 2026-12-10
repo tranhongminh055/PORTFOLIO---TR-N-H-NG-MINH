@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="wqBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0d152a"/>
+    </linearGradient>
+    <linearGradient id="wqCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#wqBg)"/>
+  <!-- Grid overlay -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="0" y1="540" x2="1280" y2="540"/>
+    <line x1="320" y1="0" x2="320" y2="720"/>
+    <line x1="640" y1="0" x2="640" y2="720"/>
+    <line x1="960" y1="0" x2="960" y2="720"/>
+  </g>
+  <!-- Top Bar -->
+  <rect width="1280" height="70" fill="#070c1a"/>
+  <line x1="0" y1="70" x2="1280" y2="70" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="64" cy="35" r="14" fill="url(#wqCyan)"/>
+  <text x="92" y="42" font-family="Poppins, Inter, sans-serif" font-size="20" font-weight="700" fill="#ffffff" letter-spacing="1.5">WHITE QUEEN</text>
+  <text x="275" y="40" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#38bdf8">BIOMETRIC WEB PORTAL • VUE 3</text>
+  <rect x="1030" y="18" width="194" height="34" rx="17" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+  <text x="1062" y="40" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#38bdf8">Netlify • Live Portal</text>
+
+  <!-- Left Hero Copy -->
+  <text x="72" y="176" font-family="monospace" font-size="14" font-weight="700" fill="#22d3ee" letter-spacing="2">SPACEX BIOMETRIC ARCHITECTURE</text>
+  <text x="72" y="236" font-family="Poppins, Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">5-Angle Face ID</text>
+  <text x="72" y="292" font-family="Poppins, Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">&amp; Smart Attendance</text>
+  <text x="72" y="344" font-family="Inter, sans-serif" font-size="17" fill="#94a3b8">Real-time 468-landmark MediaPipe registration, anti-backlight</text>
+  <text x="72" y="370" font-family="Inter, sans-serif" font-size="17" fill="#94a3b8">LUT processing, 128-D descriptors &amp; FastAPI PostgreSQL sync.</text>
+
+  <!-- 5-Angle Step Pills -->
+  <rect x="72" y="410" width="96" height="34" rx="8" fill="#0891b2"/>
+  <text x="90" y="432" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#ffffff">✓ Front</text>
+  <rect x="180" y="410" width="96" height="34" rx="8" fill="#0891b2"/>
+  <text x="200" y="432" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#ffffff">✓ Left</text>
+  <rect x="288" y="410" width="96" height="34" rx="8" fill="#0891b2"/>
+  <text x="305" y="432" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#ffffff">✓ Right</text>
+  <rect x="396" y="410" width="92" height="34" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="418" y="432" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#38bdf8">● Up</text>
+  <rect x="500" y="410" width="96" height="34" rx="8" fill="#1e293b"/>
+  <text x="520" y="432" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748b">Down</text>
+
+  <rect x="72" y="484" width="210" height="48" rx="12" fill="url(#wqCyan)"/>
+  <text x="108" y="514" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Start Face Login →</text>
+
+  <!-- Right Biometric Scanner HUD -->
+  <rect x="700" y="114" width="516" height="534" rx="22" fill="#0b1224" stroke="#1e3a5f" stroke-width="2"/>
+  <circle cx="958" cy="340" r="154" fill="none" stroke="#06b6d4" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <circle cx="958" cy="340" r="120" fill="#0f1d3a" stroke="#38bdf8" stroke-width="2"/>
+  <!-- Stylized Face Mesh Landmarks -->
+  <ellipse cx="958" cy="336" rx="68" ry="86" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity="0.8"/>
+  <circle cx="932" cy="316" r="5" fill="#38bdf8"/>
+  <circle cx="984" cy="316" r="5" fill="#38bdf8"/>
+  <line x1="958" y1="302" x2="958" y2="352" stroke="#22d3ee" stroke-width="1.5"/>
+  <path d="M 936 372 Q 958 386 980 372" fill="none" stroke="#22d3ee" stroke-width="2"/>
+  <line x1="816" y1="340" x2="1100" y2="340" stroke="#22d3ee" stroke-width="2" opacity="0.5"/>
+  <rect x="744" y="544" width="428" height="70" rx="12" fill="#070c1a" stroke="#1e293b"/>
+  <text x="768" y="574" font-family="monospace" font-size="14" font-weight="700" fill="#34d399">● MEDIAPIPE 468 LANDMARKS LOCKED</text>
+  <text x="768" y="598" font-family="monospace" font-size="13" fill="#94a3b8">128-D Descriptor Match: 99.4% • Liveness Verified</text>
+</svg>
+
